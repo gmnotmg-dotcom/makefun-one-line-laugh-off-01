@@ -1,6 +1,6 @@
 import os
 
-LINE = "I bought a book called 'How to Stop Buying Self-Help Books.' It was volume seven."
+LINE = "My houseplants kept dying, so I switched to plastic ones \u2014 now I feel guilty in color."
 
 
 def main() -> None:
